@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository is archived.** Development has moved to the [Deepseek-Harness-Plus](https://github.com/Dynesshely/Deepseek-Harness-Plus) monorepo: [`packages/dsh-plugin-dragable`](https://github.com/Dynesshely/Deepseek-Harness-Plus/tree/main/packages/dsh-plugin-dragable).
+
 <div align="center">
   <img src="docs/poster.svg" alt="Dragable Files — drag files out of DeepSeek Harness" width="100%" />
 </div>
